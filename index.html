@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evan Lin - Basketball Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-image"></div>
+    <video autoplay muted loop id="bg-video" style="display:none;">
+        <source src="basketball-bg.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="sidebar">
+        <h1>Evan Lin</h1>
+        <p>Built for the Moment.<br>Ready for the Future.</p>
+        <div class="links">
+            <a href="https://youtu.be/0jSQ368SiwQ" target="_blank">Highlights</a>
+            <a href="https://www.instagram.com/evan.lin_" target="_blank">Instagram</a>
+        </div>
+    </div>
+<script>
+    // Show image for 6 seconds, then fade in video
+    window.addEventListener('DOMContentLoaded', function() {
+        setTimeout(function() {
+            document.querySelector('.bg-image').style.opacity = 0;
+            document.getElementById('bg-video').style.display = 'block';
+            setTimeout(function() {
+                document.querySelector('.bg-image').style.display = 'none';
+            }, 800); // wait for fade out
+        }, 6000);
+    });
+</script>
+</body>
+</html>
